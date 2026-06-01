@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://cahi7t12clhup"]
+
+[ext_resource type="Texture2D" uid="uid://cjl8dg54wrpcx" path="res://assets/Planets/Parts/sphere0.png" id="1_a75xc"]
+[ext_resource type="Script" uid="uid://c3lsj285rvcfp" path="res://planet.gd" id="1_x6khl"]
+[ext_resource type="Texture2D" uid="uid://burwnu0ikawp7" path="res://assets/Planets/Parts/noise03.png" id="2_x6khl"]
+[ext_resource type="Texture2D" uid="uid://dmmfd6hjpgooh" path="res://assets/Planets/Parts/noise11.png" id="3_x32po"]
+
+[node name="Planet" type="Node2D" unique_id=1808318725]
+script = ExtResource("1_x6khl")
+
+[node name="Surface" type="Sprite2D" parent="." unique_id=462184808]
+modulate = Color(0.4, 0.29200003, 0.29200003, 1)
+texture = ExtResource("1_a75xc")
+
+[node name="Clouds1" type="Sprite2D" parent="." unique_id=955858710]
+modulate = Color(0.2548, 0.5714798, 0.91, 0.32941177)
+texture = ExtResource("2_x6khl")
+
+[node name="Clouds2" type="Sprite2D" parent="." unique_id=1029171105]
+modulate = Color(1, 0.26999998, 0.26999998, 0.45490196)
+texture = ExtResource("3_x32po")

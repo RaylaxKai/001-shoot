@@ -1,3 +1,21 @@
 [gd_scene format=3 uid="uid://cjl0gumow6bp0"]
 
+[ext_resource type="PackedScene" uid="uid://cahi7t12clhup" path="res://planet.tscn" id="1_ig7tw"]
+
 [node name="Main" type="Node2D" unique_id=1036729363]
+
+[node name="Planet" parent="." unique_id=1808318725 instance=ExtResource("1_ig7tw")]
+position = Vector2(401, 528)
+scale = Vector2(0.19869061, 0.19869061)
+
+[node name="Planet2" parent="." unique_id=1143173133 instance=ExtResource("1_ig7tw")]
+position = Vector2(796.00006, 163.00002)
+scale = Vector2(0.39419708, 0.39419708)
+
+[node name="Planet3" parent="." unique_id=1896430461 instance=ExtResource("1_ig7tw")]
+position = Vector2(229, 202.00002)
+scale = Vector2(0.27933314, 0.27933314)
+
+[node name="Planet4" parent="." unique_id=1200427453 instance=ExtResource("1_ig7tw")]
+position = Vector2(993.00006, 709)
+scale = Vector2(0.6402155, 0.6402155)
