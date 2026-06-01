@@ -1,12 +1,18 @@
 [gd_scene format=3 uid="uid://cahi7t12clhup"]
 
 [ext_resource type="Texture2D" uid="uid://cjl8dg54wrpcx" path="res://assets/Planets/Parts/sphere0.png" id="1_a75xc"]
-[ext_resource type="Script" uid="uid://c3lsj285rvcfp" path="res://planet.gd" id="1_x6khl"]
+[ext_resource type="Script" uid="uid://c3lsj285rvcfp" path="res://scripts/planet.gd" id="1_x6khl"]
+[ext_resource type="Texture2D" uid="uid://sau6ijs21nlx" path="res://assets/Misc/gradient-radial-alpha.png" id="2_deh1b"]
 [ext_resource type="Texture2D" uid="uid://burwnu0ikawp7" path="res://assets/Planets/Parts/noise03.png" id="2_x6khl"]
 [ext_resource type="Texture2D" uid="uid://dmmfd6hjpgooh" path="res://assets/Planets/Parts/noise11.png" id="3_x32po"]
+[ext_resource type="Texture2D" uid="uid://dcmqd2y1ltso0" path="res://assets/Planets/Parts/light7.png" id="5_x32po"]
 
 [node name="Planet" type="Node2D" unique_id=1808318725]
 script = ExtResource("1_x6khl")
+
+[node name="Glow" type="Sprite2D" parent="." unique_id=767858013]
+modulate = Color(1, 0.06999999, 0.06999999, 1)
+texture = ExtResource("2_deh1b")
 
 [node name="Surface" type="Sprite2D" parent="." unique_id=462184808]
 modulate = Color(0.4, 0.29200003, 0.29200003, 1)
@@ -19,3 +25,7 @@ texture = ExtResource("2_x6khl")
 [node name="Clouds2" type="Sprite2D" parent="." unique_id=1029171105]
 modulate = Color(1, 0.26999998, 0.26999998, 0.45490196)
 texture = ExtResource("3_x32po")
+
+[node name="Light" type="Sprite2D" parent="." unique_id=917684755]
+modulate = Color(1, 0.53, 0.53, 0.25882354)
+texture = ExtResource("5_x32po")

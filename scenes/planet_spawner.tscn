@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://oj6wwgveyu53"]
+
+[ext_resource type="Script" uid="uid://dewv685l1m2mn" path="res://scripts/planet_spawner.gd" id="1_5bhfo"]
+
+[node name="PlanetSpawner" type="Node2D" unique_id=75047579]
+script = ExtResource("1_5bhfo")
+
+[node name="SpawnTimer" type="Timer" parent="." unique_id=1158198049]
+wait_time = 20.0
+
+[connection signal="timeout" from="SpawnTimer" to="." method="_on_spawn_timer_timeout"]
